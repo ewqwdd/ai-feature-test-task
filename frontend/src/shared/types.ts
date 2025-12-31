@@ -1,10 +1,10 @@
-export type RequestStatus = 'PENDING' | 'IN_PROGRESS' | 'FAILED' | 'SUCCESS'
+export type RequestStatus = "PENDING" | "IN_PROGRESS" | "FAILED" | "SUCCESS";
 
 export interface ResponseType extends AnalyzePersonPayload {
-    requestId: string;
-    status: RequestStatus;
-    result?: string;
-    error?: string;
+  requestId: string;
+  status: RequestStatus;
+  result?: string;
+  error?: string;
 }
 
 export interface AnalyzePersonPayload {

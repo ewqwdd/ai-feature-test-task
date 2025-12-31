@@ -1,8 +1,7 @@
-
 #root {
-    max-width: 600px;
-    margin: 3rem auto;
-    display: flex;
-    flex-direction: column;
-    gap: 2rem;
+  max-width: 600px;
+  margin: 3rem auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
 }
